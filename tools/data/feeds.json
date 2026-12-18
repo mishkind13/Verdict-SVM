@@ -1,0 +1,38 @@
+{
+  "talos": "826b5575c9c21076a2e7c69fea9a3e3600e9d15726c28f48c73347c64dafdfb3",
+  "rl": "89cae8023545db78aa58a9c48dd2648c30f429780deaebc4bd1b808a5f1671ee",
+  "lists": {
+    "2022/11/Emotet_hashes.txt": {
+      "sha256": "c11ecbd5e6fc84089e4300361e8e92597cd4fecb0cf4e59643b10ff58271fbb4",
+      "count": 2319
+    },
+    "2022/04/haskers-gang-zingostealer.txt": {
+      "sha256": "e6f0c02db80670dcd5867f6aa882db0532d38f71ea760f60892d7e24c7b23a60",
+      "count": 349
+    },
+    "2022/05/mustang-panda.txt": {
+      "sha256": "eb1de963b3f9b460be717ae4b42c3e33c8bb8f311b53cd6b8f09b6aa1e1afbd4",
+      "count": 128
+    },
+    "2022/11/Emotet_emails.txt": {
+      "sha256": "6e65900de5800d402e50ada1a3504d4999e908d38267c75536b23796e2e854c8",
+      "count": 49
+    },
+    "2022/11/Emotet_parents.txt": {
+      "sha256": "93afb3cd11b567585b6952e6454422660f86726ed849a5771be6427cc7aacc64",
+      "count": 41
+    },
+    "2023/07/reddriverIOCs.txt": {
+      "sha256": "09afb010ff60579f9b5698634d6d99b447d4c717fe9ff002bd50ec51e40e4391",
+      "count": 10
+    },
+    "2024/04/offlrouter-virus-causes-upload-confidential-documents-to-virustotal.txt": {
+      "sha256": "0fb90d0998f4ea6a817ce9341dc175c67bcf8cf0a85ffe595d00dc0adcf9e864",
+      "count": 5
+    },
+    "2024/04/victimology-using-three-information-stealers.txt": {
+      "sha256": "aa358372e2787b9afffa3e8100bfa054361be9c72000b85e2f9968e6e5d0deb9",
+      "count": 35
+    }
+  }
+}

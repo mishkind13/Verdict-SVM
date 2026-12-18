@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.pyw text eol=lf
+*.md text eol=lf
+*.png binary
+*.vdb binary
+*.sqlite binary
+*.rar binary
+*.bin binary
+*.sig binary
+# Сохраняем подписанные файлы и входные данные сборщика побайтно.
+assets/** -text
+tools/data/** -text
+tests/data/** -text

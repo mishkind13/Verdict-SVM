@@ -1,0 +1,9 @@
+-r requirements.txt
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.11
+pycdlib==1.23.0
+pytest==9.2.0
+pytest-cov==7.1.0
+ruff==0.17.7
+bandit==1.9.4
+pip-audit==2.10.1

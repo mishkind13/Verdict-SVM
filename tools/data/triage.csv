@@ -1,0 +1,10 @@
+tag,category,file,archive,process,service,run,task,wmi,startup
+Ransomware,damage,high.hold,high.archive,critical.active,critical.active,critical.active,critical.active,critical.active,critical.active
+Backdoor,access,high.hold,high.archive,critical.active,critical.active,high.active,high.active,high.active,high.active
+Infostealer,theft,high.hold,high.archive,critical.active,high.active,high.active,high.active,high.active,high.active
+Trojan,other,medium.hold,medium.archive,high.active,high.active,high.active,high.active,high.active,high.active
+Virus,other,medium.hold,medium.archive,high.active,high.active,high.active,high.active,high.active,high.active
+IOC,indicator,medium.source,medium.archive,medium.active,medium.active,medium.active,medium.active,medium.active,medium.active
+Loader,delivery,medium.hold,medium.archive,high.active,high.active,high.active,high.active,high.active,high.active
+Signal,unspecified,medium.source,medium.archive,high.active,high.active,high.active,high.active,high.active,high.active
+Corpus,corpus,high.hold,high.archive,high.active,high.active,high.active,high.active,high.active,high.active

@@ -1,0 +1,46 @@
+# Окружение и инструменты
+.work/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Локальные ключи и настройки
+.env
+.env.*
+*.pem
+*.key
+*.dpapi
+*.pfx
+*.p12
+*.lock
+
+# Файлы сеанса, карантин и отчёты
+Данные/
+*.vqr
+*.log
+*.sqlite-*
+*.dmp
+*.bak
+
+# Сборки и виртуальные машины
+Сборка/
+Стенд/
+dist/
+build/
+*.spec
+*.exe
+*.iso
+*.vdi
+*.vhd
+*.vhdx
+*.parts
+*.zip

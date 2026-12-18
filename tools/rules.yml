@@ -1,0 +1,55 @@
+rules:
+- id: verdict.no-execution
+  languages: [python]
+  severity: ERROR
+  message: Не допускайте исполнения исследуемых объектов.
+  pattern-either:
+    - pattern: os.system(...)
+    - pattern: os.startfile(...)
+    - pattern: subprocess.$F(...)
+    - pattern: eval(...)
+    - pattern: exec(...)
+    - pattern: QProcess.start(...)
+- id: verdict.no-unpacking
+  languages: [python]
+  severity: ERROR
+  message: Извлечение на диск требует отдельной проверки.
+  pattern-either:
+    - pattern: $A.extractall(...)
+    - pattern: $A.extract(...)
+    - pattern: shutil.unpack_archive(...)
+- id: verdict.no-network
+  languages: [python]
+  severity: ERROR
+  message: Сетевые запросы разрешены только в модуле анализа.
+  paths:
+    exclude: [analysis.py]
+  pattern-either:
+    - pattern: http.client.HTTPSConnection(...)
+    - pattern: requests.$F(...)
+    - pattern: urllib.request.urlopen(...)
+    - pattern: socket.create_connection(...)
+    - pattern: socket.socket(...)
+- id: verdict.sql
+  languages: [python]
+  severity: ERROR
+  message: Параметры передаются отдельно от SQL.
+  pattern-either:
+    - pattern: $CON.execute(f"...", ...)
+    - pattern: $CON.execute($A + $B, ...)
+    - pattern: $CON.executescript(f"...")
+- id: verdict.no-unsafe-load
+  languages: [python]
+  severity: ERROR
+  message: Не десериализуйте недоверенные объекты Python.
+  pattern-either:
+    - pattern: pickle.loads(...)
+    - pattern: pickle.load(...)
+    - pattern: yaml.unsafe_load(...)
+- id: verdict.no-weak-hash
+  languages: [python]
+  severity: WARNING
+  message: Для идентификации файлов требуется SHA-256.
+  pattern-either:
+    - pattern: hashlib.md5(...)
+    - pattern: hashlib.sha1(...)

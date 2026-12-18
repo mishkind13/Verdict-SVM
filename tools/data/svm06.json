@@ -1,0 +1,13 @@
+{
+  "ember_url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win32_test.zip",
+  "ember_zip": "c05f6562dee3ace4195087be918eb00181e33bc31464c671fb5ba00c9dd5dfdb",
+  "ember_count": 127504,
+  "ember_sha256": "7b23aee81fc07aa87aa889865de057b460cb11a2262cdeac482fefc214b27313",
+  "included": 127503,
+  "hashes": 134597,
+  "forge_url": "https://github.com/YARAHQ/yara-forge/releases/download/20261213/yara-forge-rules-core.zip",
+  "forge_zip": "798f55f48546b5ee37d05b5b848ac875260d4aabb245b4b1f02976df52f337a2",
+  "forge_sha256": "0bb706410c81edcefea21ac95d178be02e523c84d79892a0123c13f99675d646",
+  "forge_count": 3057,
+  "rules": 3344
+}
